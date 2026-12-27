@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>林屿 · Lin Yu — 产品设计与前端工程个人主页</title>
+  <meta name="description" content="林屿的个人主页：专注于清晰、克制而有温度的数字产品设计与前端工程实践，记录技术、设计系统与日常思考。" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%231A1917'/><text x='50%' y='54%' dominant-baseline='central' text-anchor='middle' fill='%23F7F5F0' font-family='Georgia,serif' font-size='54'>林</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,400&family=Noto+Sans+SC:wght@400;500;600&family=Noto+Serif+SC:wght@500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" id="brand-logo" aria-label="返回顶部">
+        <span class="brand-cn">林屿</span>
+        <span class="brand-en">Lin Yu</span>
+      </a>
+
+      <div class="nav-right">
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#works" class="nav-link" id="nav-works">作品</a></li>
+          <li><a href="#about" class="nav-link" id="nav-about">关于</a></li>
+          <li><a href="#writing" class="nav-link" id="nav-writing">随笔</a></li>
+          <li><a href="#contact" class="nav-link" id="nav-contact">联系</a></li>
+        </ul>
+
+        <button
+          type="button"
+          class="theme-toggle"
+          id="theme-toggle-btn"
+          aria-label="切换浅色或深色主题"
+        >
+          <span id="theme-icon" aria-hidden="true">☀</span>
+          <span id="theme-label">日间</span>
+        </button>
+
+        <button
+          type="button"
+          class="mobile-menu-btn"
+          id="mobile-menu-btn"
+          aria-label="展开导航菜单"
+          aria-expanded="false"
+          aria-controls="nav-links"
+        >
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content reveal is-visible">
+          <p class="hero-eyebrow">DESIGN ENGINEER · SHANGHAI</p>
+          <h1 class="hero-title">
+            设计有温度的数字产品，<br />
+            打磨克制而持久的交互细节。
+          </h1>
+          <p class="hero-desc">
+            你好，我是林屿，一名介于产品设计与前端工程之间的独立创作者。过去六年，我致力于将复杂的技术能力转化为安静、直觉且耐用的日常工具。
+          </p>
+
+          <div class="hero-actions">
+            <a href="#works" class="btn btn-primary" id="hero-cta-works">浏览精选作品</a>
+            <a href="#contact" class="btn btn-secondary" id="hero-cta-contact">与我联系</a>
+          </div>
+
+          <div class="hero-meta">
+            <div class="meta-item">
+              <span class="meta-label">当前状态</span>
+              <span class="meta-value">开放 2027 Q1 独立咨询与合作</span>
+            </div>
+            <div class="meta-item">
+              <span class="meta-label">关注领域</span>
+              <span class="meta-value">设计系统 · 效率工具 · Web 动效</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal is-visible">
+          <div class="hero-frame">
+            <img
+              src="assets/hero-workspace.jpg"
+              alt="林屿的晨间工作台：木质书桌、笔记本电脑、手冲咖啡与亚麻笔记本"
+              width="800"
+              height="1000"
+            />
+          </div>
+          <div class="hero-caption">
+            <span>工作室一隅 · 晨光</span>
+            <span>31.23° N, 121.47° E</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Selected Works -->
+    <section id="works" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="section-kicker">01 / SELECTED WORKS</span>
+            <h2 class="section-title">精选项目与开源实践</h2>
+          </div>
+
+          <div class="filter-group" role="tablist" aria-label="按类别筛选作品">
+            <button type="button" class="filter-btn is-active" data-filter="all" id="filter-all">全部</button>
+            <button type="button" class="filter-btn" data-filter="product" id="filter-product">产品设计</button>
+            <button type="button" class="filter-btn" data-filter="engineering" id="filter-engineering">前端工程</button>
+            <button type="button" class="filter-btn" data-filter="opensource" id="filter-opensource">开源工具</button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projects-grid">
+          <button type="button" class="project-card reveal" data-category="product" data-project-id="quiet-notes" id="project-quiet-notes">
+            <div class="project-thumb">
+              <img src="assets/project-notes.jpg" alt="QuietNotes 极简写作应用界面展示" loading="lazy" />
+            </div>
+            <div class="project-meta">
+              <span class="project-tag">产品设计 · iOS / Web</span>
+              <span>2026</span>
+            </div>
+            <h3 class="project-title">QuietNotes — 面向长文思考的无干扰写作空间</h3>
+            <p class="project-summary">
+              围绕「纸面呼吸感」重构排版与聚焦模式，剔除多余工具栏，让作者专注文字本身的节奏。
+            </p>
+          </button>
+
+          <button type="button" class="project-card reveal" data-category="engineering" data-project-id="soundscape-dial" id="project-soundscape-dial">
+            <div class="project-thumb">
+              <img src="assets/project-soundscape.jpg" alt="Soundscape 桌面音频控制器与界面设计" loading="lazy" />
+            </div>
+            <div class="project-meta">
+              <span class="project-tag">前端工程 · WebAudio</span>
+              <span>2025</span>
+            </div>
+            <h3 class="project-title">Dial &amp; Tone — 浏览器端物理阻尼音频工作台</h3>
+            <p class="project-summary">
+              结合 Web Audio API 与高精度旋钮物理惯性算法，在网页中还原桌面硬件调音台的触感反馈。
+            </p>
+          </button>
+
+          <button type="button" class="project-card reveal" data-category="opensource" data-project-id="cjk-grid" id="project-cjk-grid">
+            <div class="project-thumb">
+              <img src="assets/project-type.jpg" alt="CJK Editorial Grid 中英文混排系统" loading="lazy" />
+            </div>
+            <div class="project-meta">
+              <span class="section-tag project-tag">开源工具 · Typography</span>
+              <span>2025</span>
+            </div>
+            <h3 class="project-title">ShuGrid — 中英文混排与基线网格 CSS 排版引擎</h3>
+            <p class="project-summary">
+              轻量零依赖的排版预设库，自动处理盘古之白、标点挤压与多语言混排的垂直韵律。
+            </p>
+          </button>
+
+          <button type="button" class="project-card reveal" data-category="product" data-project-id="eink-weather" id="project-eink-weather">
+            <div class="project-thumb">
+              <img src="assets/project-weather.jpg" alt="E-Ink 桌面气象画框" loading="lazy" />
+            </div>
+            <div class="project-meta">
+              <span class="project-tag">产品设计 · 硬件交互</span>
+              <span>2024</span>
+            </div>
+            <h3 class="project-title">Horizon Frame — 低功耗电子墨水桌面气象画框</h3>
+            <p class="project-summary">
+              为客厅与书桌设计的安静信息终端，以每小时一次的克制刷新率呈现当日天气与日照轨迹。
+            </p>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- About & Experience -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="section-kicker">02 / ABOUT &amp; EXPERIENCE</span>
+            <h2 class="section-title">关于我与工作履历</h2>
+          </div>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-prose reveal">
+            <p>
+              我相信好的软件应当像一件趁手的木工器具：初看朴素，用久了会发现每一处倒角都恰到好处。
+            </p>
+            <p>
+              本科学习工业设计，随后在前端工程与设计系统领域深耕六年。我习惯用代码直接验证设计假设，在真实的渲染帧率、字距与键盘快捷键中打磨体验，而不是停留在静态画板里。
+            </p>
+            <p>
+              工作之外，我喜欢胶片摄影、手冲浅烘咖啡，以及收集上世纪七八十年代的平面排版年鉴。
+            </p>
+
+            <div class="skills-list" aria-label="核心技能">
+              <span class="skill-chip">产品与交互设计</span>
+              <span class="skill-chip">Design Systems</span>
+              <span class="skill-chip">TypeScript / React</span>
+              <span class="skill-chip">原生 CSS 架构</span>
+              <span class="skill-chip">WebGL / Canvas 动效</span>
+              <span class="skill-chip">无障碍与性能调优</span>
+            </div>
+          </div>
+
+          <div class="timeline reveal">
+            <div class="timeline-item">
+              <span class="timeline-period">2024 — 至今</span>
+              <div>
+                <h3 class="timeline-role">独立设计工程师</h3>
+                <p class="timeline-org">Studio Lin · 上海</p>
+                <p class="timeline-desc">为早期科技团队提供从 0 到 1 的产品架构、设计系统搭建与核心前端落地。</p>
+              </div>
+            </div>
+
+            <div class="timeline-item">
+              <span class="timeline-period">2021 — 2024</span>
+              <div>
+                <h3 class="timeline-role">资深前端与设计系统负责人</h3>
+                <p class="timeline-org">Atelier Cloud</p>
+                <p class="timeline-desc">主导跨 6 条产品线的组件库与主题引擎研发，将界面交付一致性提升并大幅缩短开发周期。</p>
+              </div>
+            </div>
+
+            <div class="timeline-item">
+              <span class="timeline-period">2019 — 2021</span>
+              <div>
+                <h3 class="timeline-role">UI / UX 工程师</h3>
+                <p class="timeline-org">Monolith Labs</p>
+                <p class="timeline-desc">负责桌面端协同编辑器的画布交互与快捷键系统实现。</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Writing / Essays -->
+    <section id="writing" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="section-kicker">03 / WRITING</span>
+            <h2 class="section-title">近期随笔与技术笔记</h2>
+          </div>
+        </div>
+
+        <div class="essays-list">
+          <button type="button" class="essay-row reveal" data-essay-id="quiet-interfaces" id="essay-quiet-interfaces">
+            <span class="essay-date">2026.11</span>
+            <span class="essay-title">克制的界面：为什么我不再在首页使用复杂的视觉装饰</span>
+            <span class="essay-meta">设计思考 · 6 分钟阅读</span>
+          </button>
+
+          <button type="button" class="essay-row reveal" data-essay-id="cjk-rhythm" id="essay-cjk-rhythm">
+            <span class="essay-date">2026.08</span>
+            <span class="essay-title">网页中的中文排版韵律：行高、字重与暖色调纸面感</span>
+            <span class="essay-meta">排版工程 · 8 分钟阅读</span>
+          </button>
+
+          <button type="button" class="essay-row reveal" data-essay-id="spring-physics" id="essay-spring-physics">
+            <span class="essay-date">2026.04</span>
+            <span class="essay-title">用 40 行原生 JavaScript 实现自然阻尼的微交互动效</span>
+            <span class="essay-meta">前端实践 · 5 分钟阅读</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="contact-box reveal">
+          <div>
+            <span class="section-kicker">04 / CONTACT</span>
+            <h2 class="contact-title">有新的想法，或者想聊聊设计与工程？</h2>
+            <p class="contact-desc">
+              无论是产品顾问、设计系统合作，还是单纯交流近期的阅读与工具，都欢迎随时来信。
+            </p>
+          </div>
+
+          <div class="contact-actions">
+            <button type="button" class="email-copy-btn" id="copy-email-btn" data-email="hello@linyu.studio">
+              <span>hello@linyu.studio</span>
+              <span aria-hidden="true">↗ 复制邮箱</span>
+            </button>
+
+            <div class="social-links">
+              <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="social-link" id="link-github">GitHub</a>
+              <a href="https://x.com" target="_blank" rel="noopener noreferrer" class="social-link" id="link-x">X / Twitter</a>
+              <a href="https://okjike.com" target="_blank" rel="noopener noreferrer" class="social-link" id="link-jike">即刻</a>
+              <a href="#top" class="social-link" id="link-back-top">回到顶部 ↑</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© 2026 林屿 · Lin Yu. 手工编写于上海。</span>
+      <span>使用原生 HTML / CSS / JavaScript 构建</span>
+    </div>
+  </footer>
+
+  <!-- Detail Modal (Projects & Essays) -->
+  <div class="modal-backdrop" id="detail-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-hidden="true">
+    <div class="modal-panel">
+      <div class="modal-header">
+        <div>
+          <span class="section-kicker" id="modal-kicker"></span>
+          <h2 class="section-title" id="modal-title"></h2>
+        </div>
+        <button type="button" class="modal-close" id="modal-close-btn" aria-label="关闭弹窗">✕</button>
+      </div>
+      <div class="modal-cover" id="modal-cover-wrap" hidden>
+        <img id="modal-cover-img" src="" alt="" />
+      </div>
+      <div class="modal-body" id="modal-body"></div>
+      <div class="modal-tags" id="modal-tags"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="main.js"></script>
+</body>
+</html>
